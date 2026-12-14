@@ -1,0 +1,65 @@
+Training questions: 28192 (of 33534) | Validation questions: 5929
+Loading weights: 100%
+ 212/212 [00:00<00:00, 2257.89it/s]
+[transformers] LayoutLMv3ForQuestionAnswering LOAD REPORT from: microsoft/layoutlmv3-base
+Key                        | Status  | 
+---------------------------+---------+-
+qa_outputs.dense.weight    | MISSING | 
+qa_outputs.out_proj.bias   | MISSING | 
+qa_outputs.out_proj.weight | MISSING | 
+qa_outputs.dense.bias      | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Steps per epoch: 1762 | total steps: 3524
+epoch 1 | step 100/3524 | loss 5.741 | lr 8.52e-06 | 3 min done | ~109 min left
+epoch 1 | step 200/3524 | loss 3.953 | lr 1.70e-05 | 6 min done | ~105 min left
+epoch 1 | step 300/3524 | loss 2.741 | lr 2.56e-05 | 9 min done | ~102 min left
+epoch 1 | step 400/3524 | loss 1.837 | lr 2.95e-05 | 13 min done | ~99 min left
+epoch 1 | step 500/3524 | loss 1.617 | lr 2.86e-05 | 16 min done | ~96 min left
+epoch 1 | step 600/3524 | loss 1.390 | lr 2.77e-05 | 19 min done | ~92 min left
+epoch 1 | step 700/3524 | loss 1.316 | lr 2.67e-05 | 22 min done | ~89 min left
+epoch 1 | step 800/3524 | loss 1.242 | lr 2.58e-05 | 25 min done | ~86 min left
+epoch 1 | step 900/3524 | loss 1.184 | lr 2.48e-05 | 28 min done | ~83 min left
+epoch 1 | step 1000/3524 | loss 1.140 | lr 2.39e-05 | 32 min done | ~80 min left
+epoch 1 | step 1100/3524 | loss 1.059 | lr 2.29e-05 | 35 min done | ~76 min left
+epoch 1 | step 1200/3524 | loss 0.997 | lr 2.20e-05 | 38 min done | ~73 min left
+epoch 1 | step 1300/3524 | loss 0.928 | lr 2.10e-05 | 41 min done | ~70 min left
+epoch 1 | step 1400/3524 | loss 0.923 | lr 2.01e-05 | 44 min done | ~67 min left
+epoch 1 | step 1500/3524 | loss 0.964 | lr 1.91e-05 | 47 min done | ~64 min left
+epoch 1 | step 1600/3524 | loss 0.923 | lr 1.82e-05 | 50 min done | ~61 min left
+epoch 1 | step 1700/3524 | loss 0.911 | lr 1.73e-05 | 53 min done | ~57 min left
+
+Evaluating after epoch 1 ...
+==> epoch 1: validation ANLS 0.746 | exact match 0.652
+Writing model shards: 100%
+ 1/1 [00:00<00:00,  1.54it/s]
+    new best -> model saved to /kaggle/working/layoutlmv3_docvqa_best
+
+epoch 2 | step 1800/3524 | loss 0.767 | lr 1.63e-05 | 61 min done | ~59 min left
+epoch 2 | step 1900/3524 | loss 0.681 | lr 1.54e-05 | 65 min done | ~55 min left
+epoch 2 | step 2000/3524 | loss 0.612 | lr 1.44e-05 | 68 min done | ~52 min left
+epoch 2 | step 2100/3524 | loss 0.592 | lr 1.35e-05 | 71 min done | ~48 min left
+epoch 2 | step 2200/3524 | loss 0.622 | lr 1.25e-05 | 74 min done | ~44 min left
+epoch 2 | step 2300/3524 | loss 0.646 | lr 1.16e-05 | 77 min done | ~41 min left
+epoch 2 | step 2400/3524 | loss 0.610 | lr 1.06e-05 | 80 min done | ~38 min left
+epoch 2 | step 2500/3524 | loss 0.612 | lr 9.68e-06 | 83 min done | ~34 min left
+epoch 2 | step 2600/3524 | loss 0.610 | lr 8.74e-06 | 86 min done | ~31 min left
+epoch 2 | step 2700/3524 | loss 0.618 | lr 7.79e-06 | 90 min done | ~27 min left
+epoch 2 | step 2800/3524 | loss 0.548 | lr 6.85e-06 | 93 min done | ~24 min left
+epoch 2 | step 2900/3524 | loss 0.562 | lr 5.90e-06 | 96 min done | ~21 min left
+epoch 2 | step 3000/3524 | loss 0.560 | lr 4.96e-06 | 99 min done | ~17 min left
+epoch 2 | step 3100/3524 | loss 0.592 | lr 4.01e-06 | 102 min done | ~14 min left
+epoch 2 | step 3200/3524 | loss 0.562 | lr 3.06e-06 | 105 min done | ~11 min left
+epoch 2 | step 3300/3524 | loss 0.539 | lr 2.12e-06 | 108 min done | ~7 min left
+epoch 2 | step 3400/3524 | loss 0.542 | lr 1.17e-06 | 111 min done | ~4 min left
+epoch 2 | step 3500/3524 | loss 0.527 | lr 2.27e-07 | 115 min done | ~1 min left
+
+Evaluating after epoch 2 ...
+==> epoch 2: validation ANLS 0.779 | exact match 0.687
+Writing model shards: 100%
+ 1/1 [00:00<00:00,  1.19it/s]
+    new best -> model saved to /kaggle/working/layoutlmv3_docvqa_best
+
+Model zipped for download: /kaggle/working/layoutlmv3_docvqa_best.zip (469 MB)
+Done in 120 min | best validation ANLS 0.779

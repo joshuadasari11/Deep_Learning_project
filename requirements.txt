@@ -1,0 +1,7 @@
+# Install PyTorch with GPU support FIRST (see setup steps), then:
+#   pip install -r requirements.txt
+#   pip install transformers==<the version Kaggle printed>
+gradio
+pymupdf
+pytesseract
+pillow
